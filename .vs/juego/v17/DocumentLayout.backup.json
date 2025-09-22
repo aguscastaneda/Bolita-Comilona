@@ -1,0 +1,200 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\agust\\juego\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4167DE37-7623-7245-7179-B1129516F4B7}|Assembly-CSharp.csproj|C:\\Users\\agust\\juego\\assets\\scripts\\jugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4167DE37-7623-7245-7179-B1129516F4B7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\jugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4167DE37-7623-7245-7179-B1129516F4B7}|Assembly-CSharp.csproj|c:\\users\\agust\\juego\\assets\\scripts\\victoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4167DE37-7623-7245-7179-B1129516F4B7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\victoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4167DE37-7623-7245-7179-B1129516F4B7}|Assembly-CSharp.csproj|C:\\Users\\agust\\juego\\assets\\scripts\\camaracolision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4167DE37-7623-7245-7179-B1129516F4B7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\camaracolision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4167DE37-7623-7245-7179-B1129516F4B7}|Assembly-CSharp.csproj|c:\\users\\agust\\juego\\assets\\scripts\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4167DE37-7623-7245-7179-B1129516F4B7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4167DE37-7623-7245-7179-B1129516F4B7}|Assembly-CSharp.csproj|C:\\Users\\agust\\juego\\assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4167DE37-7623-7245-7179-B1129516F4B7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4167DE37-7623-7245-7179-B1129516F4B7}|Assembly-CSharp.csproj|C:\\Users\\agust\\juego\\assets\\scripts\\killzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4167DE37-7623-7245-7179-B1129516F4B7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\killzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4167DE37-7623-7245-7179-B1129516F4B7}|Assembly-CSharp.csproj|C:\\Users\\agust\\juego\\assets\\scripts\\controladorsonido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4167DE37-7623-7245-7179-B1129516F4B7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\controladorsonido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4167DE37-7623-7245-7179-B1129516F4B7}|Assembly-CSharp.csproj|C:\\Users\\agust\\juego\\assets\\scripts\\volumen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4167DE37-7623-7245-7179-B1129516F4B7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\volumen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4167DE37-7623-7245-7179-B1129516F4B7}|Assembly-CSharp.csproj|C:\\Users\\agust\\juego\\assets\\scripts\\objetocolectible.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4167DE37-7623-7245-7179-B1129516F4B7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\objetocolectible.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4167DE37-7623-7245-7179-B1129516F4B7}|Assembly-CSharp.csproj|C:\\Users\\agust\\juego\\assets\\scripts\\enemigo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4167DE37-7623-7245-7179-B1129516F4B7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemigo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4167DE37-7623-7245-7179-B1129516F4B7}|Assembly-CSharp.csproj|C:\\Users\\agust\\juego\\assets\\scripts\\movimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4167DE37-7623-7245-7179-B1129516F4B7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\movimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "victoria.cs",
+              "DocumentMoniker": "C:\\Users\\agust\\juego\\Assets\\scripts\\victoria.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\victoria.cs",
+              "ToolTip": "C:\\Users\\agust\\juego\\Assets\\scripts\\victoria.cs",
+              "RelativeToolTip": "Assets\\scripts\\victoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-29T22:07:12.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Enemigo.cs",
+              "DocumentMoniker": "C:\\Users\\agust\\juego\\Assets\\scripts\\Enemigo.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\Enemigo.cs",
+              "ToolTip": "C:\\Users\\agust\\juego\\Assets\\scripts\\Enemigo.cs",
+              "RelativeToolTip": "Assets\\scripts\\Enemigo.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-19T21:11:59.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Movimiento.cs",
+              "DocumentMoniker": "C:\\Users\\agust\\juego\\Assets\\scripts\\Movimiento.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\Movimiento.cs",
+              "ToolTip": "C:\\Users\\agust\\juego\\Assets\\scripts\\Movimiento.cs",
+              "RelativeToolTip": "Assets\\scripts\\Movimiento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-10T03:50:22.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ControladorSonido.cs",
+              "DocumentMoniker": "C:\\Users\\agust\\juego\\Assets\\scripts\\ControladorSonido.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\ControladorSonido.cs",
+              "ToolTip": "C:\\Users\\agust\\juego\\Assets\\scripts\\ControladorSonido.cs",
+              "RelativeToolTip": "Assets\\scripts\\ControladorSonido.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-06T20:10:03.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "volumen.cs",
+              "DocumentMoniker": "C:\\Users\\agust\\juego\\Assets\\scripts\\volumen.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\volumen.cs",
+              "ToolTip": "C:\\Users\\agust\\juego\\Assets\\scripts\\volumen.cs",
+              "RelativeToolTip": "Assets\\scripts\\volumen.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T22:58:21.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainMenu.cs",
+              "DocumentMoniker": "C:\\Users\\agust\\juego\\Assets\\scripts\\MainMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\MainMenu.cs",
+              "ToolTip": "C:\\Users\\agust\\juego\\Assets\\scripts\\MainMenu.cs",
+              "RelativeToolTip": "Assets\\scripts\\MainMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T22:20:44.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Killzone.cs",
+              "DocumentMoniker": "C:\\Users\\agust\\juego\\Assets\\scripts\\killzone.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\killzone.cs",
+              "ToolTip": "C:\\Users\\agust\\juego\\Assets\\scripts\\killzone.cs",
+              "RelativeToolTip": "Assets\\scripts\\killzone.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T14:28:12.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "objetoColectible.cs",
+              "DocumentMoniker": "C:\\Users\\agust\\juego\\Assets\\scripts\\objetoColectible.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\objetoColectible.cs",
+              "ToolTip": "C:\\Users\\agust\\juego\\Assets\\scripts\\objetoColectible.cs",
+              "RelativeToolTip": "Assets\\scripts\\objetoColectible.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:08:55.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "jugador.cs",
+              "DocumentMoniker": "C:\\Users\\agust\\juego\\Assets\\scripts\\jugador.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\jugador.cs",
+              "ToolTip": "C:\\Users\\agust\\juego\\Assets\\scripts\\jugador.cs",
+              "RelativeToolTip": "Assets\\scripts\\jugador.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T02:17:56.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CamaraColision.cs",
+              "DocumentMoniker": "C:\\Users\\agust\\juego\\Assets\\scripts\\CamaraColision.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\CamaraColision.cs",
+              "ToolTip": "C:\\Users\\agust\\juego\\Assets\\scripts\\CamaraColision.cs",
+              "RelativeToolTip": "Assets\\scripts\\CamaraColision.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-10T04:11:30.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\agust\\juego\\Assets\\scripts\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\GameManager.cs",
+              "ToolTip": "C:\\Users\\agust\\juego\\Assets\\scripts\\GameManager.cs",
+              "RelativeToolTip": "Assets\\scripts\\GameManager.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAqwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T01:45:56.017Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
